@@ -1,0 +1,32 @@
+body{
+  margin:0;
+  padding:0;
+}
+
+.nature {
+   
+   margin-bottom:10%;
+   height:104px;
+   padding-top:10%;
+}
+
+.nature img {
+  width: 50%;
+  margin-left:25%;
+  margin-right:25%;
+}
+
+.click{
+   border: 2px ridge rgb(17, 16, 16);
+   margin-top:121px;
+   line-height: 2.5;
+   padding: 0 20px;
+   font-size: 1.2rem;
+   text-align: center;
+   width:50%;
+  margin-left:25%;
+  color: white;
+  text-shadow: 1px 1px 1px black;
+  background: #9b2a44;
+  background: linear-gradient(90deg, rgb(71, 32, 41) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+}
